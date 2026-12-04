@@ -1,9 +1,17 @@
 import type { Metadata, Viewport } from "next";
-import { Host_Grotesk } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import ServiceWorkerRegistration from "@/components/ServiceWorkerRegistration";
 
-const host = Host_Grotesk({ subsets: ["latin"], weight: ["400", "600"], variable: "--font-host", display: "swap" });
+// Host Grotesk (Latin), kept here so a build never depends on Google Fonts. One variable file covers both weights.
+const host = localFont({
+  src: [
+    { path: "./fonts/host-grotesk-latin.woff2", weight: "400", style: "normal" },
+    { path: "./fonts/host-grotesk-latin.woff2", weight: "600", style: "normal" },
+  ],
+  variable: "--font-host",
+  display: "swap",
+});
 
 const title = "Jeff Chow · Product Manager";
 const description =
