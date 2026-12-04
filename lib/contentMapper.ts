@@ -40,21 +40,6 @@ export interface Project {
   metricNote?: string; // Methodology/context for sensitive or ambiguous metrics
 }
 
-export interface PersonaHandshake {
-  headline: string;
-  greeting: string; // "Hey there—" or "Hi there—"
-  intro: string; // One punchy sentence
-  body: string; // 3-4 sentences max
-  cta: string; // Collaborative invitation
-  focus: string;
-  // Legacy field for backward compatibility
-  subheadline?: string;
-}
-
-export interface PersonaMap {
-  [key: string]: PersonaHandshake;
-}
-
 export const projects: Project[] = [
   // Featured Projects - Personal projects
   // Hoolie project in stealth mode - commented out
@@ -124,10 +109,10 @@ export const projects: Project[] = [
       "founder": "Accuracy went from 60% to 95%+, which halved pilot time and supported two renewals and a new multi-million-dollar customer.",
     },
     headline: "Onboarding in hours instead of weeks",
-    summary: "Every new enterprise customer needed 4–6 weeks of engineering setup before a pilot could start. I sat with compliance teams, redesigned onboarding around self-serve configuration, and built parts of the front end myself. Setup now takes a few hours, and live customers grew from 2 to 7 in seven months.",
+    summary: "Every new enterprise customer needed weeks or months of engineering setup before a pilot could start. I sat with compliance teams, redesigned onboarding around self-serve configuration, and built parts of the front end myself. Setup now takes a few hours, and live customers grew from 2 to 7 in seven months.",
     roleTitle: "Product & Growth Lead",
     scope: "Strategy, UX, Front end",
-    before: "Weeks of engineering setup per customer",
+    before: "Weeks or months of engineering setup per customer",
     after: "Hours, through self-serve configuration",
     title: "Scaling Salient’s Compliance Product Line",
     company: "Salient",
@@ -141,7 +126,7 @@ export const projects: Project[] = [
     metrics: ["2 → 7 Enterprise Customers", "60% → 95%+ AI Performance", "Weeks or Months → Hours"],
     industry: ["enterprise", "ai-ml", "compliance"],
     category: "featured-work",
-    teamSize: "Lean product team: 1 PM working directly with 2 AI/ML engineers",
+    teamSize: "1 PM working directly with 2 AI/ML engineers",
     budget: "Resource-constrained team responsible for onboarding, AI quality, review UX, and new product work",
     stakeholders: ["Product & Growth Lead — me", "2 AI/ML engineers", "Enterprise customers"],
     role: "I owned this product line, including customer discovery, roadmap decisions, workflow design, launches, and commercial conversations. I worked day to day with two AI/ML engineers, and directly with the enterprise compliance teams using the product.",
@@ -156,22 +141,22 @@ export const projects: Project[] = [
       "engineer": "I worked with data science to define the outputs and added a feedback loop so results improved with use.",
       "founder": "Every beta user converted, contributing to a six-figure pipeline.",
     },
-    headline: "Ten hours of spreadsheets, now twenty minutes",
-    summary: "Procurement teams spent 10+ hours in spreadsheets and documents to understand their own data. I researched how they made vendor decisions and worked with data science, design and engineering on an insights dashboard that shows where each answer comes from. The work now takes about 20 minutes, and NPS rose from 5 to 40.",
+    headline: "Ten hours of spreadsheets, now under thirty minutes",
+    summary: "Procurement teams spent 10+ hours in spreadsheets and documents to understand their own data. I researched how they made vendor decisions and worked with data science, design and engineering on an insights dashboard that shows where each answer comes from. The work now takes under 30 minutes, and NPS rose from 5 to 40.",
     roleTitle: "Product Manager",
     scope: "Discovery, AI UX, Strategy",
     before: "10+ hours in spreadsheets per decision",
-    after: "About 20 minutes with automated insights",
+    after: "Under 30 minutes with automated insights",
     title: "Glo Insights: Automating Fortune 500 Strategic Sourcing",
     company: "Globality",
     year: "2022",
     image: "/assets/case-study-globality.png",
-    description: "Reduced procurement decision time by 97% for global enterprises. Transformed a 10-hour manual document grind into a 20-minute automated insight dashboard.",
+    description: "Cut procurement decisions from 10+ hours to under 30 minutes for global enterprises, by turning a manual document grind into an automated insight dashboard.",
     problem: "Fortune 500 procurement teams were drowning in countless pages of documents. Analysts spent 10+ hours per decision manually copying data from 100-page vendor proposals into spreadsheets. This manual friction delayed million-dollar contracts by weeks and reduced strategic sourcing to a game of data entry.",
     approach: "Shadowed analysts to pinpoint the points of failure. I discovered that 80% of their time was spent on repetitive extraction rather than negotiation or strategy. I designed an AI-powered dashboard that didn't just summarize text, but visualized cost breakdowns and compliance risks in the exact table formats they already used, ensuring the product felt like an extension of their existing expertise.",
-    impact: "• Reduced procurement decision time by 97% (10+ hours to <30 minutes) by automating document extraction from 100-page vendor proposals.\n• Achieved 80% user adoption by designing an AI dashboard that visualized data in the exact table formats analysts already used.\n• Increased vendor processing capacity by 4x per cycle by eliminating manual data entry and enabling faster strategic analysis.",
+    impact: "• Cut procurement decision time from 10+ hours to under 30 minutes by automating document extraction from 100-page vendor proposals.\n• Achieved 80% user adoption by designing an AI dashboard that visualized data in the exact table formats analysts already used.\n• Increased vendor processing capacity by 4x per cycle by eliminating manual data entry and enabling faster strategic analysis.",
     fullStory: "At Globality, I tackled a classic enterprise bottleneck: the gap between big data and actionable decisions. By observing procurement analysts in their natural environment, I realized they didn't need a new tool to learn, they needed their old spreadsheets to be automated. I led the development of 'Glo Insights' to bridge this gap. This dashboard didn't just save time; it changed the culture of the procurement department from 'gut-feel' data entry to high-speed strategic analysis.",
-    metrics: ["97% Time Reduction", "80% Adoption Rate", "Fortune 500 Clients"],
+    metrics: ["10+ Hours → Under 30 Minutes", "80% Adoption Rate", "Fortune 500 Clients"],
     industry: ["enterprise", "ai-ml", "procurement"],
     category: "featured-work",
     teamSize: "7 (3 engineers, 1 designer, 1 user researcher, 1 data scientist, 1 PM)",
@@ -368,16 +353,16 @@ export const projects: Project[] = [
     roleTitle: "Product Manager / Advisor",
     scope: "Field research, UX, Strategy",
     before: "3 minutes, staff verifies each visit",
-    after: "15 seconds, customer scans the receipt",
+    after: "10 seconds, customer scans the receipt",
     title: "Meed: Solving Adoption via Digital Loyalty",
     company: "Meed Loyalty",
     year: "2024",
     image: "/assets/case-study-meed.png",
     link: "https://www.meedloyalty.com/features-scan",
-    description: "Achieved 78% user adoption, nearly 4X the original target, by automating receipt capture. Transformed a high-friction manual process into a 15-second digital experience, driving a 15X increase in active users.",
+    description: "Achieved 78% user adoption, nearly 4X the original target, by automating receipt capture. Transformed a high-friction manual process into a 10-second digital experience, driving a 15X increase in active users.",
     problem: "The loyalty program was failing because it ignored the kitchen rush. The original system required 2-3 minutes of manual input and staff verification. On-site observation revealed that during peak service, staff were too overwhelmed to manage loyalty, resulting in only 20 active users per restaurant.",
     approach: "Conducted in person research by shadowing restaurant staff during peak lunch hours in Hong Kong. I identified that the true friction was staff cognitive load, especially during dining rush hours. I pivoted the product strategy to a customer-led model using OCR (Optical Character Recognition) technology. This allowed customers to scan receipts and earn points in 10 seconds with zero staff intervention, removing the bottleneck entirely.",
-    impact: "• Reduced customer transaction time by 92% (3 minutes to 15 seconds) by building an OCR receipt scanning system that eliminated staff verification.\n• Achieved 78.4% adoption (4x the 20% target) by removing staff cognitive load during peak service hours.\n• Grew active users by 15x by enabling online loyalty point redemption and unlocking new recurring revenue.",
+    impact: "• Cut customer transaction time from 3 minutes to 10 seconds by building an OCR receipt scanning system that eliminated staff verification.\n• Achieved 78.4% adoption (4x the 20% target) by removing staff cognitive load during peak service hours.\n• Grew active users by 15x by enabling online loyalty point redemption and unlocking new recurring revenue.",
     fullStory: "At Meed, I learned that a product is only as good as its worst user environment. By spending time in busy HK and Singapore restaurants, I saw that the best technology in the world wouldn't work if it required an overwhelmed waiter to press a button. \n\nI led the pivot to an OCR-based system that empowered the customer while protecting the staff's workflow. We shipped the feature in 30 days. The result was a 15X jump in active users and a product that became our primary sales differentiator.",
     metrics: ["78.4% Adoption Rate", "15X Active User Growth", "New Recurring Revenue"],
     industry: ["startups", "fintech", "loyalty"],
@@ -471,7 +456,7 @@ export const projects: Project[] = [
     summary: "Product teams were sorting customer feedback by hand and did not trust AI tools to do it for them. I interviewed 20+ customers, recruited three design partners, and designed a tagging flow where each correction improved the model. Accuracy rose from 70% to 85%, and every beta customer committed to buy.",
     roleTitle: "Product Manager",
     scope: "Discovery, AI quality, 0 to 1",
-    before: "8 hours a week triaging feedback by hand",
+    before: "8–12 hours a week triaging feedback by hand",
     after: "3 hours a week, with AI doing the sorting",
     title: "AI Feedback Engine: From Manual Analysis to Revenue-Ready Beta",
     company: "Productbot AI",
@@ -545,321 +530,3 @@ export const projects: Project[] = [
     stakeholders: ["VP Creative", "Engineering Director", "MGM Cotai Leadership", "C-suite"],
   },
 ];
-
-
-// Map of which project IDs should be shown for each persona
-// If a persona is not listed, it will show all projects (default behavior)
-// Based on portfolio-structure.md persona priorities
-const PERSONA_PROJECT_MAP: Record<string, string[]> = {
-  default: [
-    "salient-enterprise-ai",
-    "globality-insights",
-    "productbot-dashboard",
-    "meed-receipt-scanning",
-  ],
-  designer: [
-    "salient-enterprise-ai",
-    "meed-receipt-scanning",
-  ],
-  founder: [
-    "salient-enterprise-ai",
-    "productbot-dashboard",
-    "meed-receipt-scanning",
-  ],
-  investor: [
-    "salient-enterprise-ai",
-    "productbot-dashboard",
-  ],
-  recruiter: [
-    "salient-enterprise-ai",
-    "productbot-dashboard",
-    "meed-receipt-scanning",
-  ],
-  "product-leader": [
-    "salient-enterprise-ai",
-    "productbot-dashboard",
-    "meed-receipt-scanning",
-  ],
-  engineer: [
-    "salient-enterprise-ai",
-    "productbot-dashboard",
-  ],
-};
-
-/**
- * Check if a project should be shown for a given persona
- */
-function shouldShowProjectForPersona(projectId: string, persona: string): boolean {
-  // If persona has a specific mapping, only show those projects
-  const personaProjects = PERSONA_PROJECT_MAP[persona];
-  if (personaProjects) {
-    return personaProjects.includes(projectId);
-  }
-
-  // If persona not in map, show all (fallback)
-  return true;
-}
-
-/**
- * Get all featured work projects (for "View All" functionality)
- */
-export function getAllFeaturedWork(persona: string = "default"): Project[] {
-  const featuredWorkProjects = projects.filter((project) => project.category === "featured-work" || !project.category);
-  return featuredWorkProjects.map((project) => getProjectForPersona(project, persona));
-}
-
-export function getFeaturedProjects(persona: string = "default"): Project[] {
-  const featuredProjects = projects.filter((project) => project.category === "featured-project");
-  return featuredProjects.map((project) => getProjectForPersona(project, persona));
-}
-
-export function getFeaturedWork(persona: string = "default"): Project[] {
-  const featuredWorkProjects = projects.filter((project) => {
-    // First filter by category
-    const isFeaturedWork = project.category === "featured-work" || !project.category;
-    if (!isFeaturedWork) return false;
-    
-    // Then filter by persona
-    return shouldShowProjectForPersona(project.id, persona);
-  });
-  
-  return featuredWorkProjects.map((project) => getProjectForPersona(project, persona));
-}
-
-// Calculate persona-specific aggregate stats from all accomplishments
-export function getAggregateStats(persona: string = "default"): string[] {
-  const featuredWorkProjects = projects.filter(
-    (project) => project.category === "featured-work"
-  );
-
-  // Base aggregate calculations (all are sums of accomplishments)
-  const totalRevenue = "Multi-Company Commercial Impact";
-  const totalValue = "Multi-Million-Dollar Commercial Impact";
-  const timeSavings = "85K+ Hours Saved Annually";
-  const userAdoption = "80% Enterprise Adoption Rate";
-  const avgTimeReduction = "85% Average Time Reduction";
-  const zeroToOneLaunches = "Multiple 0→1 Product Launches";
-  const engineeringLeverage = "End-to-End Engineering Automation";
-  const enterpriseImpact = "Fortune 500 Teams Impacted";
-  const fraudAccuracy = "75% Fraud Detection Accuracy";
-  const potentialImpact = "Multi-Billion-Dollar Market";
-  const crossFunctionalTeams = "Cross-Functional Team Leadership";
-
-  // Persona-specific stat combinations
-  switch (persona) {
-    case "designer":
-      return [
-        avgTimeReduction,
-        userAdoption,
-        "100+ User Research Sessions",
-        "Human-Centered Product Design",
-      ];
-
-    case "founder":
-      return [
-        totalRevenue,
-        engineeringLeverage,
-        zeroToOneLaunches,
-        "8-Week Product Launches",
-      ];
-
-    case "investor":
-      return [
-        engineeringLeverage,
-        totalValue,
-        potentialImpact,
-        "Strategic Lifecycle Ownership",
-      ];
-
-    case "recruiter":
-      return [
-        totalValue,
-        avgTimeReduction,
-        userAdoption,
-        `${featuredWorkProjects.length} Products Across 4+ Industries`,
-      ];
-
-    case "product-leader":
-      return [
-        totalRevenue,
-        crossFunctionalTeams,
-        avgTimeReduction,
-        "Strategic Lifecycle Ownership",
-      ];
-
-    case "engineer":
-      return [
-        engineeringLeverage,
-        avgTimeReduction,
-        "AI/ML Product Development",
-        timeSavings,
-      ];
-
-    default:
-      return [
-        totalValue,
-        timeSavings,
-        userAdoption,
-      ];
-  }
-}
-
-// Persona-based handshake system
-export const personaHandshakes: PersonaMap = {
-  designer: {
-    headline: "PM. Builder. User Advocate.",
-    greeting: "Hey there! I'm Jeff.",
-    intro: "I build products in the field, not in Figma.",
-    body: "I've shadowed users in restaurant kitchens, live operations rooms, and procurement offices—that's how I **reduced decision time by 97%** and **improved Net Promoter Score (NPS) by 800%**.",
-    cta: "Want to build something users will love? Let's talk.",
-    focus: "Empathy & Craft",
-  },
-  founder: {
-    headline: "PM. Revenue-Driver. Creator.",
-    greeting: "Hey there! I'm Jeff.",
-    intro: "I build products that make money—fast.",
-    body: "I've built **0→1 products on startup timelines**, created meaningful commercial impact across multiple companies, and helped AI systems become trusted parts of customer workflows. I ship outcomes, not feature lists.",
-    cta: "Let's talk about what we could build together.",
-    focus: "Speed, Revenue, & Capital Efficiency",
-  },
-  investor: {
-    headline: "PM. Strategist. Builder.",
-    greeting: "Hey there! I'm Jeff.",
-    intro: "I build products that create defensible moats.",
-    body: "In the last two years: I built end-to-end engineering automation that delivered outsized leverage from off-the-shelf tooling, and shipped products that created 6-month competitive leads. I think in terms of unit economics, capital efficiency, and long-term defensibility—not just feature lists. Product strategy should directly map to business strategy.",
-    cta: "Let's talk about what's possible.",
-    focus: "Scalability & Strategic Lifecycle",
-  },
-  recruiter: {
-    headline: "PM. Builder. Results-Driven.",
-    greeting: "Hi there! I'm Jeff.",
-    intro: "I've spent 7+ years building AI products at startups and enterprises.",
-    body: "Most recently, I've scaled enterprise AI adoption, improved product reliability and engagement, and turned repeated customer needs into reusable capabilities. Earlier work includes **97% friction reduction at Globality** and enterprise product development at Visa.",
-    cta: "Let's talk about what I can bring to your team.",
-    focus: "Qualifications & Cultural Fit",
-  },
-  "product-leader": {
-    headline: "PM. Builder. Strategic Leader.",
-    greeting: "Hey there! I'm Jeff. ",
-    intro: "I own strategic initiatives from ideation to revenue.",
-    body: "I've led products that **drove 40% account expansion**, coordinated cross-functional teams of 10+ across engineering and data science, and shipped enterprise AI tools that became primary sales differentiators. I clear bottlenecks, I don't create them.",
-    cta: "Let's talk about scaling impact together.",
-    focus: "Strategic Ownership & Leadership",
-  },
-  engineer: {
-    headline: "PM. Builder. Technical Partner.",
-    greeting: "Hey there! I'm Jeff. ",
-    intro: "I write PRDs you'll actually want to read.",
-    body: "I've built AI products, **automated engineering workflows end-to-end**, and shipped features you'll be proud of. I document edge cases, respect constraints, and never hand-wave feasibility.",
-    cta: "Let's ship something great together.",
-    focus: "Technical Partnership & Mutual Respect",
-  },
-  default: {
-    headline: "Complex problems. Scalable AI products.",
-    greeting: "Hey there! I'm Jeff.",
-    intro: "I’m a builder PM who turns messy customer workflows into products people trust—and businesses can scale.",
-    body: "I work across **0→1 discovery and 1→10 productization**: finding the real problem, prototyping the first answer, making the AI reliable, and turning repeated customer needs into reusable capabilities. Technical enough to build, strategic enough to know what not to.",
-    cta: "Let's talk about what we could build together.",
-    focus: "Broad Appeal & Proven Impact",
-  },
-};
-
-export function getPersonaFromJobTitle(jobTitle: string): string {
-  if (!jobTitle) return "default";
-
-  const title = jobTitle.toLowerCase();
-
-  // Handle new onboarding flow job titles
-  if (title === "recruiter") {
-    return "recruiter";
-  }
-  if (title === "engineer") {
-    return "engineer";
-  }
-  if (title === "product leader") {
-    return "product-leader";
-  }
-  if (title === "designer") {
-    return "designer";
-  }
-  if (title === "founder") {
-    return "founder";
-  }
-  if (title === "investor") {
-    return "investor";
-  }
-  if (title === "generalist" || title === "other") {
-    return "default";
-  }
-
-  // Legacy mappings for other job titles
-  if (title.includes("designer") || title.includes("ux") || title.includes("design")) {
-    return "designer";
-  }
-  if (title.includes("founder") || title.includes("ceo") || title.includes("co-founder")) {
-    return "founder";
-  }
-  if (title.includes("investor") || title.includes("advisor") || title.includes("board")) {
-    return "investor";
-  }
-  if (title.includes("recruiter") || title.includes("talent") || title.includes("hr")) {
-    return "recruiter";
-  }
-  if (
-    title.includes("vp product") ||
-    title.includes("director of product") ||
-    title.includes("head of product") ||
-    title.includes("product lead")
-  ) {
-    return "product-leader";
-  }
-  if (
-    title.includes("engineer") ||
-    title.includes("developer") ||
-    title.includes("tech lead") ||
-    title.includes("cto")
-  ) {
-    return "engineer";
-  }
-
-  return "default";
-}
-
-
-export function getPersonaHandshake(
-  persona: string,
-  jobTitle: string = ""
-): PersonaHandshake {
-  const handshake = personaHandshakes[persona] || personaHandshakes.default;
-
-  // Return handshake directly - no name personalization needed
-  return handshake;
-}
-
-/**
- * Get persona-specific content for a project
- * Returns the persona-specific version if available, otherwise returns the default content
- */
-export function getProjectForPersona(project: Project, persona: string = "default"): Project {
-  // If no persona content or persona is default, return project as-is
-  if (!project.personaContent || persona === "default") {
-    return project;
-  }
-
-  const personaContent = project.personaContent[persona];
-  if (!personaContent) {
-    return project;
-  }
-
-  // Merge persona-specific content with default content
-  return {
-    ...project,
-    title: personaContent.title || project.title,
-    description: personaContent.description || project.description,
-    metrics: personaContent.metrics || project.metrics,
-    problem: personaContent.problem || project.problem,
-    approach: personaContent.approach || project.approach,
-    impact: personaContent.impact || project.impact,
-    fullStory: personaContent.fullStory || project.fullStory,
-  };
-}

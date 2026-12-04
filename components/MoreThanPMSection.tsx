@@ -11,13 +11,13 @@ const WIDGET_SRC = `https://w.soundcloud.com/player/?url=${encodeURIComponent(
 const WIDGET_API = "https://w.soundcloud.com/player/api.js";
 
 const photos = [
-  { src: "/assets/photos/train-window.jpg", alt: "A passenger reading a phone, seen through a train window", portrait: true },
-  { src: "/assets/photos/bookshop-cat.jpg", alt: "A tabby cat sitting in a box in a bookshop window", portrait: false },
-  { src: "/assets/photos/wall-light.jpg", alt: "Late sunlight falling across a wall behind pine needles", portrait: true },
-  { src: "/assets/photos/tram-stop.jpg", alt: "A person waiting at a tram stop under a web of overhead wires", portrait: false },
-  { src: "/assets/photos/lasers.jpg", alt: "A crowd under red lasers and green stage lights", portrait: true },
-  { src: "/assets/photos/shrine-gate.jpg", alt: "A stone gate framed by pine trees, with people walking toward a red bridge", portrait: false },
-  { src: "/assets/photos/wing.jpg", alt: "An aircraft wing at dusk through a cabin window", portrait: false },
+  { src: "/assets/web/train-window.jpg", alt: "A passenger reading a phone, seen through a train window", portrait: true },
+  { src: "/assets/web/bookshop-cat.jpg", alt: "A tabby cat sitting in a box in a bookshop window", portrait: false },
+  { src: "/assets/web/wall-light.jpg", alt: "Late sunlight falling across a wall behind pine needles", portrait: true },
+  { src: "/assets/web/tram-stop.jpg", alt: "A person waiting at a tram stop under a web of overhead wires", portrait: false },
+  { src: "/assets/web/lasers.jpg", alt: "A crowd under red lasers and green stage lights", portrait: true },
+  { src: "/assets/web/shrine-gate.jpg", alt: "A stone gate framed by pine trees, with people walking toward a red bridge", portrait: false },
+  { src: "/assets/web/wing.jpg", alt: "An aircraft wing at dusk through a cabin window", portrait: false },
 ];
 
 type PlayerState = "idle" | "loading" | "playing" | "paused";
@@ -62,7 +62,7 @@ function Waveform({ playing }: { playing: boolean }) {
       }
       ctx.lineWidth = 1.8;
       ctx.lineJoin = "round";
-      ctx.strokeStyle = "#D9541A";
+      ctx.strokeStyle = "#F04A0A";
       ctx.stroke();
 
       if (!still) frame = requestAnimationFrame(draw);
@@ -145,7 +145,7 @@ function MusicPlayer() {
           type="button"
           onClick={toggle}
           aria-label={playing ? "Pause the music" : "Play my music"}
-          className="flex h-14 w-14 flex-shrink-0 items-center justify-center rounded-full bg-pine text-mist transition-colors hover:bg-[#1D3A30] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-filament"
+          className="flex h-14 w-14 flex-shrink-0 items-center justify-center rounded-full bg-pine text-mist transition-colors hover:bg-[#333] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-filament"
         >
           {playing ? <Pause className="h-5 w-5" /> : <Play className="ml-0.5 h-5 w-5" />}
         </button>
@@ -181,10 +181,9 @@ function MusicPlayer() {
 
 export default function MoreThanPMSection() {
   return (
-    <section id="more-than-pm" className="scroll-mt-20 overflow-x-clip px-6 py-20 md:px-10 md:py-28">
-      <div className="mx-auto max-w-5xl">
-        <div className="field-label mb-4">Outside work</div>
-        <h2 className="mb-12 text-3xl font-bold leading-tight text-pine md:text-5xl">Off the clock</h2>
+    <section id="more-than-pm" data-needs="3" className="isolate overflow-x-clip pt-[var(--gap)]">
+      <div>
+        <h2 className="mb-12">Off the clock</h2>
 
         {/* Music */}
         <div className="relative grid gap-6 border-t border-black/10 py-10 md:grid-cols-[220px_1fr] md:gap-12">
@@ -202,7 +201,7 @@ export default function MoreThanPMSection() {
                 href={SOUNDCLOUD_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-pine underline underline-offset-4 hover:text-[#5F7A5A]"
+                className="inline-flex min-h-[44px] items-center text-pine underline underline-offset-4 hover:text-[#BF3A05]"
               >
                 SoundCloud
               </a>
@@ -210,7 +209,7 @@ export default function MoreThanPMSection() {
                 href="https://open.spotify.com/artist/1f0n7cFsvYawQBuzj6EAfD"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-pine underline underline-offset-4 hover:text-[#5F7A5A]"
+                className="inline-flex min-h-[44px] items-center text-pine underline underline-offset-4 hover:text-[#BF3A05]"
               >
                 Spotify
               </a>

@@ -95,7 +95,7 @@ export default function PhotoStack({ photos }: { photos: StackPhoto[] }) {
               <div
                 onPointerDown={isTop ? onPointerDown : undefined}
                 onClick={isTop ? () => !moved.current && sendToBottom(1) : undefined}
-                className={`relative overflow-hidden rounded-sm border-[6px] border-white bg-white shadow-[0_6px_22px_rgba(16,35,29,0.18)] ${
+                className={`relative overflow-hidden rounded-sm border-[6px] border-white bg-white shadow-[0_6px_22px_rgba(20,20,20,0.18)] ${
                   photo.portrait ? "h-full max-h-full aspect-[2/3]" : "w-full aspect-[3/2]"
                 } ${isTop ? "cursor-grab touch-pan-y active:cursor-grabbing" : ""}`}
                 style={{
@@ -126,7 +126,7 @@ export default function PhotoStack({ photos }: { photos: StackPhoto[] }) {
           id="photo-next"
           type="button"
           onClick={() => sendToBottom(1)}
-          className="text-sm font-medium text-pine underline underline-offset-4 hover:text-[#5F7A5A] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-filament"
+          className="min-h-[44px] text-sm font-medium text-pine underline underline-offset-4 hover:text-[#BF3A05] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-filament"
         >
           Next photo
         </button>

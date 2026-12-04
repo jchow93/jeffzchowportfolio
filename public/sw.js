@@ -1,11 +1,10 @@
 // Service Worker for aggressive image caching
-const CACHE_NAME = 'portfolio-images-v1';
+const CACHE_NAME = 'portfolio-images-v2';
 const IMAGE_CACHE_DURATION = 31536000; // 1 year in seconds
 
 // Assets to cache immediately
 const STATIC_ASSETS = [
   '/assets/logo.png',
-  '/assets/profile.JPG',
 ];
 
 // Install event - cache static assets

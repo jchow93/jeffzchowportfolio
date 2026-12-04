@@ -1,87 +1,27 @@
-# Jeff Chow Portfolio
+# Jeff Chow's portfolio
 
-Personalized portfolio built with Next.js, React, and Tailwind CSS.
+The site for [jeffzchow.com](https://jeffzchow.com). A visitor says who they are and how long they have, and the page fits itself to that. Both answers travel in the link, for example `jeffzchow.com/#recruiter-30s`.
 
-## Features
-
-- ✅ Industry-based personalization
-- ✅ View selector dropdown (Founder, Engineer, Product Leader, Designer, Investor, General)
-- ✅ Minimal, clean design (inspired by johnyvino.com)
-- ✅ Responsive design
-
-## Setup
-
-### 1. Install Dependencies
+## Preview
 
 ```bash
 npm install
-```
-
-### 2. Update Email
-
-Edit `components/Navigation.tsx` and replace `jeff@example.com` with your actual email.
-
-### 4. Run Development Server
-
-```bash
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) in your browser.
+Then open http://localhost:3001.
 
-## Project Structure
+## Editing
 
-```
-portfolio-site/
-├── app/
-│   ├── page.tsx          # Main page
-│   ├── layout.tsx        # Root layout
-│   └── globals.css       # Global styles
-├── components/
-│   ├── Navigation.tsx    # Top navigation
-│   ├── ViewSelector.tsx  # View selector dropdown
-│   ├── HeroSection.tsx   # Hero section
-│   ├── ProjectsSection.tsx # Projects list
-│   └── ProjectCard.tsx   # Individual project card
-├── lib/
-│   ├── localStorage.ts   # LocalStorage management
-│   └── contentMapper.ts # Content mapping logic
-└── package.json
-```
+- **Headline, the four stories' titles and results, About, questions:** `lib/homeContent.ts`
+- **The full case studies, and the line each reader sees (`lenses`):** `lib/contentMapper.ts`
+- **The figure inside each long story:** `components/Moments.tsx`
+- **Music, photos and the rest of "Off the clock":** `components/MoreThanPMSection.tsx`
+- **Colours and layout:** `app/globals.css`
+- **Photos the site uses:** `public/assets/web` (about 900px on the long side)
 
-## Customization
+Links look like `#reader-time`. Readers: `recruiter`, `product-leader`, `designer`, `engineer`, `founder`. Times: `3s`, `30s`, `3min`, `all`.
 
-### Add Projects
+## Going live
 
-Edit `lib/contentMapper.ts` and add projects to the `projects` array.
-
-### Update Content
-
-- Headlines: Edit `contentMap` in `lib/contentMapper.ts`
-- Personal info: Edit `components/Navigation.tsx` and `app/layout.tsx`
-
-### Styling
-
-Styles are in Tailwind CSS. Edit `tailwind.config.ts` for theme customization.
-
-## Deployment
-
-### Deploy to Vercel (Recommended)
-
-1. Push to GitHub
-2. Import project in Vercel
-3. Deploy!
-
-### Other Platforms
-
-Build the project:
-
-```bash
-npm run build
-npm start
-```
-
-## License
-
-Private project.
-
+Anything merged into `main` is published to GitHub Pages.

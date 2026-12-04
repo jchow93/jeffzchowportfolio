@@ -1,53 +1,39 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
+import { Host_Grotesk } from "next/font/google";
 import "./globals.css";
 import ServiceWorkerRegistration from "@/components/ServiceWorkerRegistration";
 
+const host = Host_Grotesk({ subsets: ["latin"], weight: ["400", "600"], variable: "--font-host", display: "swap" });
+
+const title = "Jeff Chow · Product Manager";
+const description =
+  "I find the product hiding inside a messy customer problem. Product manager for enterprise AI, with a design and engineering background.";
+
 export const metadata: Metadata = {
-  title: "Jeff Chow · Product Manager",
-  description: "Product manager who designs the workflow, not just the screen. Enterprise AI products, from first version to scale.",
-  icons: {
-    icon: "/assets/logo.png",
-  },
+  metadataBase: new URL("https://jeffzchow.com"),
+  title,
+  description,
+  icons: { icon: "/assets/logo.png" },
   openGraph: {
-    title: "Jeff Chow · Product Manager",
-    description: "I design the workflow, not just the screen.",
+    title,
+    description,
     type: "website",
+    url: "/",
+    images: [{ url: "/assets/web/share.png", width: 1200, height: 630, alt: "I find the product hiding inside a messy customer problem. Jeff Chow, product manager." }],
   },
-  twitter: {
-    card: "summary_large_image",
-    title: "Jeff Chow · Product Manager",
-    description: "I design the workflow, not just the screen.",
-  },
-  other: {
-    // Preload critical images via link tags
-    'link-preload-logo': '/assets/logo.png',
-    'link-preload-profile': '/assets/profile.JPG',
-  },
+  twitter: { card: "summary_large_image", title, description, images: ["/assets/web/share.png"] },
 };
 
-export default function RootLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
+export const viewport: Viewport = { themeColor: "#FAFAF8" };
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
-      <head>
-        {/* Preload critical images */}
-        <link
-          rel="preload"
-          as="image"
-          href="/assets/logo.png"
-          fetchPriority="high"
-        />
-        <link
-          rel="preload"
-          as="image"
-          href="/assets/profile.JPG"
-          fetchPriority="high"
-        />
-      </head>
+    <html lang="en" className={host.variable}>
       <body>
+        {/* Without JavaScript there is no slider, so show everything. */}
+        <noscript>
+          <style>{`.more{grid-template-rows:1fr!important;opacity:1!important;visibility:visible!important}.more .bar i,.work ins,.untangle i{transform:none!important}.work ins{opacity:1!important}.inst,.text-link{display:none!important}`}</style>
+        </noscript>
         <ServiceWorkerRegistration />
         {children}
       </body>
