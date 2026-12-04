@@ -135,7 +135,7 @@ export const projects: Project[] = [
   {
     id: "globality-insights",
     lenses: {
-      "recruiter": "Enterprise B2B SaaS. 60%+ adoption within three months, and every beta user converted.",
+      "recruiter": "Enterprise B2B SaaS. 80% adoption, and every beta user converted.",
       "product-leader": "When core engineering was reassigned, I kept the project moving by building reusable components with the internal tools team.",
       "designer": "The dashboard showed where each number came from and how the AI reached its conclusion, so people could trust it.",
       "engineer": "I worked with data science to define the outputs and added a feedback loop so results improved with use.",
