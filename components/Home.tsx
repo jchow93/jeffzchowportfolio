@@ -471,15 +471,15 @@ export default function Home() {
             <div>
               <h2>I also made a timer.</h2>
               <p>
-                In Senko Timer a stick of incense burns down as the time runs out. I designed, built and shipped it to
-                the App Store on my own.
+                In Senko Timer you pull a stick of incense to set the time, light it, and watch it burn down. Or a candle,
+                an ice pop, a match. I designed, built and shipped it to the App Store on my own.
               </p>
               <p>
                 <a href="https://apps.apple.com/us/app/senko-timer/id6840173814">See Senko Timer</a>
               </p>
             </div>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/assets/web/senko.jpg" width={800} height={512} loading="lazy" alt="Senko Timer’s incense stick inside its timer ring" />
+            <img src="/assets/web/senko-2.jpg" width={800} height={512} loading="lazy" alt="Three Senko Timer screens: a candle burning down, a stick of incense being pulled to 25 minutes, and a grid of saved timers in bright colors" />
           </section>
         </More>
 
